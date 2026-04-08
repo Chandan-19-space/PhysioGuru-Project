@@ -1,0 +1,35 @@
+PhysioGuru AI Model - Evaluation Report
+=======================================
+
+Total Test Samples: 5801
+Overall Accuracy:   91.24%
+
+Detailed Metrics (Precision, Recall, F1-Score):
+-----------------------------------------------
+                                            precision    recall  f1-score   support
+
+          Assisted Seated Leg Raise (Left)       0.95      0.98      0.96       471
+         Assisted Seated Leg Raise (Right)       0.89      0.96      0.93       423
+    Band Shoulder External Rotation (Left)       0.65      0.98      0.78       287
+   Band Shoulder External Rotation (Right)       0.90      0.44      0.59       259
+                                    Lunges       1.00      1.00      1.00         6
+            Pendulum Shoulder Swing (Left)       1.00      1.00      1.00       296
+           Pendulum Shoulder Swing (Right)       1.00      1.00      1.00       301
+                   Seated Arm Raise (Left)       1.00      1.00      1.00       391
+                  Seated Arm Raise (Right)       1.00      1.00      1.00       341
+                   Seated Leg Raise (Left)       0.97      0.93      0.95       340
+                  Seated Leg Raise (Right)       0.95      0.86      0.90       369
+                                    Squats       1.00      1.00      1.00         3
+ Standing Arm Abduction with Weight (Left)       0.79      0.75      0.77       346
+Standing Arm Abduction with Weight (Right)       0.75      0.76      0.76       327
+                  Supine Heel Slide (Left)       0.95      0.97      0.96       456
+                 Supine Heel Slide (Right)       0.88      1.00      0.94       397
+          Supine Straight Leg Raise (Left)       0.96      0.94      0.95       402
+         Supine Straight Leg Raise (Right)       1.00      0.87      0.93       381
+                              Warrior Pose       1.00      1.00      1.00         5
+
+                                  accuracy                           0.91      5801
+                                 macro avg       0.93      0.92      0.92      5801
+                              weighted avg       0.92      0.91      0.91      5801
+
+Confusion Matrix data matches 'confusion_matrix.png'.

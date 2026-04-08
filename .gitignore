@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Javascript/React
+node_modules/
+dist/
+.DS_Store
+
+# Large Data & Models
+# GitHub rejects files > 100MB. If your model is huge, uncomment the next line:
+# *.h5
+backend/Datasets/
